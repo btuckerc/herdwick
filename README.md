@@ -28,7 +28,7 @@ answer them as conversations, or drop into the live terminal.
 - Live terminal (SwiftTerm), a key bar and an opt-in typing mode.
 - Start an agent in two taps in any workspace or folder on the host, or in an empty pane; attach files.
 - Plain SSH (device key or password) or an embedded Tailscale node.
-- No account, no analytics, nothing installed on your machine.
+- No Herdwick account or analytics. The host needs herdr and SSH.
 
 On iPad the inbox and the conversation sit side by side.
 
@@ -38,6 +38,19 @@ On iPad the inbox and the conversation sit side by side.
 
 [Support](https://btuckerc.dev/herdwick/support) ·
 [Privacy](https://btuckerc.dev/privacy/herdwick)
+
+## Can I use Herdwick away from my desk?
+
+Yes, while your Mac or Linux host is awake and reachable. The agents
+run there. Herdwick is the iPhone or iPad client.
+
+1. Start [herdr](https://herdr.dev) on the host and open an agent there.
+2. Connect Herdwick to that host over SSH. If you already have a route
+   to the machine, Tailscale is optional.
+3. Open the agent in the inbox to reply, or switch to its terminal.
+
+If the inbox is empty, check that herdr sees the session under the same
+host user. See the [connection guide](https://btuckerc.dev/herdwick/support).
 
 ## Requirements
 
